@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Frequently Asked Questions — DataBridge Offline File Workbench</title>
+  <meta name="description" content="Answers about DataBridge v1.1.2: offline privacy, merging Excel/CSV files with different headers, batch image conversion, macOS/Windows first-launch security steps, and free tier quotas.">
+  <link rel="canonical" href="https://databridge.icu/faq.html">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Why does macOS or Windows show a security warning on first launch, and how do I open DataBridge?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "DataBridge is distributed directly by an independent developer without paid Apple notarization or EV code-signing certificates. On macOS, drag DataBridge to Applications, then open System Settings -> Privacy & Security and click Open Anyway. On Windows, click More info -> Run anyway on the SmartScreen prompt."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How do I merge multiple Excel or CSV files with mismatched or out-of-order column headers?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Drop all your .xlsx, .xls, or .csv files into DataBridge. It reads every file's header row, matches identical or variant column names regardless of column order, and exports a unified spreadsheet locally."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does DataBridge upload my files to any server?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. All spreadsheet normalization, list comparison, and batch media conversion happen 100% locally on your computer."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How does the 15-export Free tier work?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "DataBridge v1.1.2 includes 15 free successful exports (5 successful exports each across its 3 core table workflows) with no account registration required. DataBridge Pro ($12.99/month) unlocks unlimited exports."
+        }
+      }
+    ]
+  }
+  </script>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; color: #1c1917; background: #faf8f5; margin: 0; padding: 0; line-height: 1.65; }
+    .wrap { max-width: 820px; margin: 0 auto; padding: 48px 24px 80px; }
+    nav { display: flex; justify-content: space-between; align-items: center; margin-bottom: 48px; }
+    nav a { color: #44403c; text-decoration: none; font-size: 14px; font-weight: 500; }
+    h1 { font-size: 32px; letter-spacing: -0.02em; margin: 0 0 28px; }
+    .faq-item { background: #fff; border: 1px solid #e7e5e4; border-radius: 12px; padding: 20px 24px; margin-bottom: 18px; }
+    .faq-item h2 { font-size: 18px; margin: 0 0 8px; color: #1c1917; }
+    .faq-item p, .faq-item ul { margin: 0; color: #44403c; font-size: 15px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a href="https://databridge.icu/" style="font-weight:700;font-size:17px;color:#1c1917;">DataBridge</a>
+      <div style="display:flex;gap:20px;">
+        <a href="https://databridge.icu/">Home</a>
+        <a href="https://databridge.icu/vs-online-converters.html">Offline vs. Online</a>
+        <a href="https://databridge.icu/pricing.html">Pricing</a>
+      </div>
+    </nav>
+
+    <h1>Frequently Asked Questions</h1>
+
+    <div class="faq-item" style="background:#fbf8f1;border-color:#e6dcc8;">
+      <h2>1. Why does macOS or Windows show a security warning on first launch, and how do I open DataBridge?</h2>
+      <p>DataBridge is distributed directly as an independent build without paid Apple notarization or EV code-signing certificates. Your OS displays a standard first-run prompt:</p>
+      <ul style="margin-top:8px;padding-left:20px;">
+        <li><strong>macOS:</strong> Drag DataBridge into <em>Applications</em>. When blocked on first launch, open <strong>System Settings → Privacy &amp; Security</strong>, scroll down, and click <strong>Open Anyway</strong>.</li>
+        <li><strong>Windows:</strong> Click <strong>More info</strong> on the Microsoft Defender SmartScreen dialog, then click <strong>Run anyway</strong>.</li>
+      </ul>
+      <p style="margin-top:8px;font-size:13px;color:#57534e;">You can verify exact installer integrity against our published SHA-256 checksums on the <a href="https://databridge.icu/#download">home page</a>.</p>
+    </div>
+
+    <div class="faq-item">
+      <h2>2. How do I merge multiple Excel or CSV files with mismatched or out-of-order column headers?</h2>
+      <p>Select or drag in all your <code>.xlsx</code>, <code>.xls</code>, or <code>.csv</code> files. DataBridge scans every header row, aligns matching columns regardless of column order, lets you map variant column names in one place, and exports a clean combined spreadsheet locally.</p>
+    </div>
+
+    <div class="faq-item">
+      <h2>3. Does DataBridge upload my spreadsheets or images to the cloud?</h2>
+      <p>Never. DataBridge executes 100% locally on your Mac or Windows machine. Your financial tables, vendor quotes, customer lists, and images never leave your hard drive.</p>
+    </div>
+
+    <div class="faq-item">
+      <h2>4. How does the Free tier (15 exports) work?</h2>
+      <p>DataBridge v1.1.2 includes <strong>15 free successful exports</strong> (5 successful exports each across its 3 core table workflows) out of the box—no account registration or credit card required. If you need unlimited exports, <a href="https://databridge.icu/pricing.html">DataBridge Pro ($12.99/month)</a> unlocks unlimited usage. Any unused free exports remain preserved even if a Pro subscription ends.</p>
+    </div>
+
+    <div class="faq-item">
+      <h2>5. Which image formats are supported in the offline media converter?</h2>
+      <p>DataBridge converts batches of HEIC, WEBP, PNG, JPG/JPEG, BMP, and TIFF images locally with no file-size limits or upload queues.</p>
+    </div>
+  </div>
+</body>
+</html>
