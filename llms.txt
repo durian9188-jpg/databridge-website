@@ -26,4 +26,4 @@
 - Merge Excel Files With Different Column Order: https://databridge.icu/merge-excel-files-different-columns.html
 - Combine Multiple CSV Files Offline: https://databridge.icu/combine-csv-files-offline.html
 - Batch Spreadsheet Consolidation: https://databridge.icu/batch-spreadsheet-consolidation.html
-- Direct macOS Download (Cloudflare R2): https://github.com/durian9188-jpg/databridge-website/releases/download/v1.1.2/DataBridge-1.1.2-macOS-arm64-Branded.dmg
+- Direct macOS Download (Cloudflare R2): https://databridge.icu/downloads/DataBridge-1.1.2-macOS-arm64-Branded.dmg
