@@ -23,3 +23,7 @@
 - 100% local execution on macOS (Apple Silicon `.dmg`) and Windows 10/11 (`.exe` installer and `.zip` portable build).
 - SHA-256 checksums are published on https://databridge.icu/ and GitHub Releases.
 - Distributed as an unsigned/unnotarized indie build: macOS users allow first run via *System Settings → Privacy & Security → Open Anyway*; Windows users click *More info → Run anyway* on SmartScreen.
+- Merge Excel Files With Different Column Order: https://databridge.icu/merge-excel-files-different-columns.html
+- Combine Multiple CSV Files Offline: https://databridge.icu/combine-csv-files-offline.html
+- Batch Spreadsheet Consolidation: https://databridge.icu/batch-spreadsheet-consolidation.html
+- Direct macOS Download (Cloudflare R2): https://dl.databridge.icu/DataBridge-1.1.2-macOS-arm64-Branded.dmg
