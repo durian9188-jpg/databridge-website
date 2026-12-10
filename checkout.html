@@ -150,6 +150,37 @@ h1 {
   text-decoration: underline;
 }
 </style>
+<!-- DataBridge SEO Schema & Analytics -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "DataBridge",
+  "operatingSystem": "macOS, Windows",
+  "applicationCategory": "BusinessApplication",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "softwareVersion": "1.1.2",
+  "description": "Offline desktop tool to batch merge, clean, and consolidate Excel (.xlsx, .xls) and CSV files with mismatched columns locally without uploading sensitive data to the cloud.",
+  "url": "https://databridge.icu/",
+  "downloadUrl": "https://github.com/durian9188-jpg/databridge-website/releases/download/v1.1.2/DataBridge-1.1.2-macOS-arm64-Branded.dmg"
+}
+</script>
+<script>
+document.addEventListener('click', function(e) {
+  var a = e.target.closest('a[href*=".dmg"], a[href*="apps.microsoft.com"]');
+  if (a) {
+    try {
+      var logs = JSON.parse(localStorage.getItem('db_dl_events') || '[]');
+      logs.push({ url: a.href, page: location.pathname, ts: new Date().toISOString() });
+      localStorage.setItem('db_dl_events', JSON.stringify(logs.slice(-50)));
+    } catch (_) {}
+  }
+});
+</script>
 </head>
 <body>
 
@@ -205,7 +236,8 @@ h1 {
 
   <div class="notice" id="legal-notice">
     Payments securely processed by Paddle (Merchant of Record).
-    <br>Manage subscription, update payment method, or cancel anytime at <a href="https://checkout.paddle.com" target="_blank" rel="noopener">Paddle Buyer Portal</a>.
+    <br>Manage subscription, update payment method, or cancel anytime at <a href="https://checkout.paddle.com" target="_blank" rel="noopener">Paddle Buyer Portal</a>
+<p style="font-size:12px;color:#666;margin-top:8px;">macOS tip: If Gatekeeper warns on first launch, right-click <strong>DataBridge.app</strong> &rarr; <strong>Open</strong> (or run <code>xattr -cr /Applications/DataBridge.app</code>).</p>.
   </div>
 </div>
 

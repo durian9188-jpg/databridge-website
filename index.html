@@ -419,12 +419,44 @@ h1{letter-spacing:-2px}
 }
 </script>
   <meta name="msvalidate.01" content="5E243E22720E0CCD9D57FD81231C2123" />
+<!-- DataBridge SEO Schema & Analytics -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "DataBridge",
+  "operatingSystem": "macOS, Windows",
+  "applicationCategory": "BusinessApplication",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "softwareVersion": "1.1.2",
+  "description": "Offline desktop tool to batch merge, clean, and consolidate Excel (.xlsx, .xls) and CSV files with mismatched columns locally without uploading sensitive data to the cloud.",
+  "url": "https://databridge.icu/",
+  "downloadUrl": "https://github.com/durian9188-jpg/databridge-website/releases/download/v1.1.2/DataBridge-1.1.2-macOS-arm64-Branded.dmg"
+}
+</script>
+<script>
+document.addEventListener('click', function(e) {
+  var a = e.target.closest('a[href*=".dmg"], a[href*="apps.microsoft.com"]');
+  if (a) {
+    try {
+      var logs = JSON.parse(localStorage.getItem('db_dl_events') || '[]');
+      logs.push({ url: a.href, page: location.pathname, ts: new Date().toISOString() });
+      localStorage.setItem('db_dl_events', JSON.stringify(logs.slice(-50)));
+    } catch (_) {}
+  }
+});
+</script>
 </head>
 <body>
 
 <header>
 <div class="container nav">
 <a class="brand" href="#">Data<span>Bridge</span></a>
+<p style="font-size:12px;color:#666;margin-top:8px;">macOS tip: If Gatekeeper warns on first launch, right-click <strong>DataBridge.app</strong> &rarr; <strong>Open</strong> (or run <code>xattr -cr /Applications/DataBridge.app</code>).</p>
 <div class="nav-right">
 <a class="nav-link" href="#features" data-en="Features" data-zh="功能">Features</a>
 <a class="nav-link" href="pricing.html" data-en="Pricing" data-zh="价格">Pricing</a>
