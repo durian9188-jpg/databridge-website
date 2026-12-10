@@ -440,7 +440,7 @@ h1{letter-spacing:-2px}
 </script>
 <script>
 document.addEventListener('click', function(e) {
-  var a = e.target.closest('a[href*=".dmg"], a[href*="apps.microsoft.com"]');
+  var a = e.target.closest('a[href*=".dmg"], a[href*=".exe"], a[href*=".zip"], a[href*="apps.microsoft.com"]');
   if (a) {
     try {
       var logs = JSON.parse(localStorage.getItem('db_dl_events') || '[]');
@@ -641,7 +641,7 @@ document.addEventListener('click', function(e) {
 <h2 data-en="Get DataBridge 1.1.2." data-zh="下载 DataBridge 1.1.2。">Get DataBridge 1.1.2.</h2>
 <p data-en="Public release build for macOS (Apple Silicon) and Windows (64-bit)." data-zh="适用于 macOS (Apple 芯片) 与 Windows (64位) 的桌面正式发布版。">Public release build for macOS (Apple Silicon) and Windows (64-bit).</p>
 <div class="actions">
-<a class="btn primary" href="https://github.com/durian9188-jpg/databridge-releases/releases/download/v1.1.2/DataBridge-1.1.2-macOS-arm64-Branded.dmg" download="DataBridge-1.1.2-macOS-arm64-Branded.dmg" data-en="↓ macOS (Apple Silicon .dmg)" data-zh="↓ macOS (Apple 芯片 .dmg)">↓ macOS (Apple Silicon .dmg)</a>
+<a class="btn primary" href="https://github.com/durian9188-jpg/databridge-website/releases/download/v1.1.2/DataBridge-1.1.2-macOS-arm64-Branded.dmg" download="DataBridge-1.1.2-macOS-arm64-Branded.dmg" data-en="↓ macOS (Apple Silicon .dmg)" data-zh="↓ macOS (Apple 芯片 .dmg)">↓ macOS (Apple Silicon .dmg)</a>
 <a class="btn primary" href="https://github.com/durian9188-jpg/databridge-releases/releases/download/v1.1.2/DataBridge-1.1.2-Windows-x64-Setup.exe" download="DataBridge-1.1.2-Windows-x64-Setup.exe" data-en="↓ Windows Setup (.exe)" data-zh="↓ Windows 安装向导 (.exe)">↓ Windows 安装向导 (.exe)</a>
 <a class="btn" style="background:#f4f4f2;color:#333;border:1px solid #eaeae7;" href="https://github.com/durian9188-jpg/databridge-releases/releases/download/v1.1.2/DataBridge-1.1.2-Windows-x64-Portable.zip" download="DataBridge-1.1.2-Windows-x64-Portable.zip" data-en="↓ Windows Portable (.zip)" data-zh="↓ Windows 便携版 (.zip)">↓ Windows 便携版 (.zip)</a>
 </div>

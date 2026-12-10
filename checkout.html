@@ -171,7 +171,7 @@ h1 {
 </script>
 <script>
 document.addEventListener('click', function(e) {
-  var a = e.target.closest('a[href*=".dmg"], a[href*="apps.microsoft.com"]');
+  var a = e.target.closest('a[href*=".dmg"], a[href*=".exe"], a[href*=".zip"], a[href*="apps.microsoft.com"]');
   if (a) {
     try {
       var logs = JSON.parse(localStorage.getItem('db_dl_events') || '[]');

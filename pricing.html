@@ -114,7 +114,7 @@ footer{border-top:1px solid var(--line);padding:35px 0;color:#999;font-size:12px
 </script>
 <script>
 document.addEventListener('click', function(e) {
-  var a = e.target.closest('a[href*=".dmg"], a[href*="apps.microsoft.com"]');
+  var a = e.target.closest('a[href*=".dmg"], a[href*=".exe"], a[href*=".zip"], a[href*="apps.microsoft.com"]');
   if (a) {
     try {
       var logs = JSON.parse(localStorage.getItem('db_dl_events') || '[]');
